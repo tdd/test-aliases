@@ -1,4 +1,4 @@
-import upfrontESLint from "@doctolib/upfront-dev/eslint.config.js";
+import upfrontESLint from '@doctolib/upfront-dev/eslint.config.js'
 
 export default [
   ...upfrontESLint,
@@ -6,8 +6,8 @@ export default [
     languageOptions: {
       parserOptions: {
         tsconfigRootDir: import.meta.dirname,
-        project: ["tsconfig.json", "packages/*/tsconfig.json"],
+        project: ['tsconfig.json'],
       },
     },
   },
-];
+]
