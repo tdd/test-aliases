@@ -3,6 +3,9 @@
   "version": "1.0.0",
   "type": "module",
   "scripts": {
+    "bundle": "vite build --outDir dist/bundle",
+    "build": "tsc --project ./tsconfig.build.json",
+    "dev": "vite",
     "lint": "eslint --max-warnings 5 --no-warn-ignored",
     "test:unit": "vitest",
     "type-check": "tsc --noEmit"
@@ -11,6 +14,11 @@
     "@testing-library/jest-dom": "^6.9.1",
     "@testing-library/react": "^16.3.1",
     "import-single-ts": "^1.2.1",
+    "vite": "^6.4.1",
     "vitest": "^3.2.4"
+  },
+  "dependencies": {
+    "react": "^19.2.3",
+    "react-dom": "^19.2.3"
   }
 }
