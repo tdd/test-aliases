@@ -3,9 +3,9 @@
   "version": "1.0.0",
   "type": "module",
   "scripts": {
-    "bundle": "vite build --outDir dist/bundle",
+    "bundle": "webpack --mode=production",
     "build": "tsc --project ./tsconfig.build.json",
-    "dev": "vite",
+    "dev": "webpack serve --mode=development",
     "lint": "eslint --max-warnings 5 --no-warn-ignored",
     "test:unit": "vitest",
     "type-check": "tsc --noEmit"
@@ -13,9 +13,14 @@
   "devDependencies": {
     "@testing-library/jest-dom": "^6.9.1",
     "@testing-library/react": "^16.3.1",
+    "html-webpack-plugin": "^5.6.5",
     "import-single-ts": "^1.2.1",
+    "ts-loader": "^9.5.4",
+    "typescript": "^5.9.3",
     "vite": "^6.4.1",
-    "vitest": "^3.2.4"
+    "vitest": "^3.2.4",
+    "webpack-cli": "^6.0.1",
+    "webpack-dev-server": "^5.2.3"
   },
   "dependencies": {
     "react": "^19.2.3",
