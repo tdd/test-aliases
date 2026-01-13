@@ -3,6 +3,27 @@
   "version": "1.0.0",
   "type": "module",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "bundle": "vite build",
+    "bundle:webpack": "webpack --mode=production",
+    "dev": "vite",
+    "dev:webpack": "webpack serve --mode=development",
+    "test:unit": "vitest"
+  },
+  "devDependencies": {
+    "@testing-library/jest-dom": "^6.9.1",
+    "@testing-library/react": "^16.3.1",
+    "html-webpack-plugin": "^5.6.5",
+    "import-single-ts": "^1.2.1",
+    "ts-loader": "^9.5.4",
+    "typescript": "^5.9.3",
+    "vite": "^6.4.1",
+    "vitest": "^3.2.4",
+    "webpack-cli": "^6.0.1",
+    "webpack-dev-server": "^5.2.3"
+  },
+  "dependencies": {
+    "package-a": "^1.0.0",
+    "react": "^19.2.3",
+    "react-dom": "^19.2.3"
   }
 }

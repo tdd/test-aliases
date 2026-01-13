@@ -3,9 +3,11 @@
   "version": "1.0.0",
   "type": "module",
   "scripts": {
-    "bundle": "webpack --mode=production",
-    "build": "tsc --project ./tsconfig.build.json",
-    "dev": "webpack serve --mode=development",
+    "bundle": "vite build",
+    "bundle:webpack": "webpack --mode=production",
+    "build": "tsc --project ./tsconfig.build.json && tsc-alias --project ./tsconfig.build.json",
+    "dev": "vite",
+    "dev:webpack": "webpack serve --mode=development",
     "lint": "eslint --max-warnings 5 --no-warn-ignored",
     "test:unit": "vitest",
     "type-check": "tsc --noEmit"
@@ -16,6 +18,7 @@
     "html-webpack-plugin": "^5.6.5",
     "import-single-ts": "^1.2.1",
     "ts-loader": "^9.5.4",
+    "tsc-alias": "^1.8.16",
     "typescript": "^5.9.3",
     "vite": "^6.4.1",
     "vitest": "^3.2.4",
@@ -25,5 +28,13 @@
   "dependencies": {
     "react": "^19.2.3",
     "react-dom": "^19.2.3"
+  },
+  "exports": {
+    "./loading-screen": {
+      "development": "./src/app/components/loading-screen/loading-screen.tsx",
+      "import": "./dist/app/components/loading-screen/loading-screen.js",
+      "types": "./dist/app/components/loading-screen/loading-screen.d.ts",
+      "default": "./dist/app/components/loading-screen/loading-screen.js"
+    }
   }
 }
