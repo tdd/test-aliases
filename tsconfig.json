@@ -1,0 +1,3 @@
+{
+  "extends": ["@doctolib/upfront-dev/tsconfig.json"]
+}

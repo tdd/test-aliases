@@ -1,0 +1,10 @@
+{
+  "name": "package-a",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "lint": "eslint --max-warnings 5 --no-warn-ignored",
+    "test:unit": "vitest",
+    "type-check": "tsc --noEmit"
+  }
+}
