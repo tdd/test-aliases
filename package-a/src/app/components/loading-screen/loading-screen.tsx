@@ -1,4 +1,4 @@
-import { useAuth } from '../../../core/authentication/hooks'
+import { useAuth } from '#core/authentication/hooks/index'
 
 export function LoadingScreen() {
   useAuth()

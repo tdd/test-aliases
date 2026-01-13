@@ -12,7 +12,11 @@
     "test:unit": "vitest",
     "type-check": "tsc --noEmit"
   },
+  "imports": {
+    "#core/*": "./dist/core/*.js"
+  },
   "devDependencies": {
+    "@doctolib/upfront-dev": "^7.3.0",
     "@testing-library/jest-dom": "^6.9.1",
     "@testing-library/react": "^16.3.1",
     "html-webpack-plugin": "^5.6.5",
